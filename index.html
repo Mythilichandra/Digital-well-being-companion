@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Digital well being companion</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YOUR DIGITAL WELL BEING COMPANION </title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>✨ YOUR DIGITAL WELL-BEING COMPANION</h2>
+    <p class="subtitle">A gentle reminder to take care of your mind, your energy, and your time.</p>
+
+    <label>Your Daily Screen-Time Goal (minutes)</label>
+    <input type="number" id="goalInput" placeholder="How much screen time feels healthy for you?">
+
+    <button onclick="setGoal()">Save My Goal</button>
+
+    <label>How much time did you spend today?</label>
+    <input type="number" id="usedInput" placeholder="Enter minutes you spent on screens">
+
+    <button onclick="addUsage()">Add Today’s Screen Time</button>
+
+    <div class="stats">
+        <p><strong>Your Goal:</strong> <span id="goalText">0</span> min</p>
+        <p><strong>Used Today:</strong> <span id="usedText">0</span> min</p>
+        <p><strong>You Still Have:</strong> <span id="remainingText">0</span> min left</p>
+    </div>
+
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <p class="message" id="messageText"></p>
+
+    <p class="footer-note"> Tiny habits,mighty results! </p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
